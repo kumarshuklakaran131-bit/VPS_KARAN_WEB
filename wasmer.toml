@@ -1,0 +1,11 @@
+[package]
+name = "karan/vps-karan-web"
+version = "0.1.0"
+
+[[command]]
+name = "run"
+module = "php/php:php"
+runner = "wasi"
+
+[command.annotations.wasi]
+main-args = ["-t", "/app", "-S", "localhost:8080"]
